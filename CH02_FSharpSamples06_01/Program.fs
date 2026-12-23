@@ -7,8 +7,8 @@ let mutable 這是一個字串變數_01 = "ABCDEFGHIJ"
 let mutable _XDataString : string = "Visual F# 2017 String Type"
 let mutable combineData : string = 
     thisIsAStringConstant + "    " +
-    這是字串變數 + "    " ^
-    這是一個字串變數_01 ^ "    " ^
+    這是字串變數 + "    " +
+    這是一個字串變數_01 + "    " +
     _XDataString
 
 System.Console.WriteLine(thisIsAStringConstant)
