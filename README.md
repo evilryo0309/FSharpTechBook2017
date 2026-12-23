@@ -6,6 +6,23 @@ Visual F# 2017 的第 2 章範例練習，八個主控台小專案。範例出�
 
 *English: Eight small F# console projects, examples from a 2017 F# book (chapter 2). They cover functions, operators, tuples, reference cells, strings, .NET string and date APIs, and recursion. Each one's real output is below.*
 
+**[作品頁 Work page](https://evilryo0309.github.io/work/fsharptechbook2017/)** · [怎麼執行 How to run](#怎麼執行-how-to-run) · [全部的執行結果 Every output](#執行結果)
+
+![其中四個範例印出的結果：函數、遞迴、Tuple、字串與脫逸字元 What four of the examples print](docs/output.png)
+
+## 怎麼執行 How to run
+
+需要 [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)。在方案資料夾執行：
+
+```
+dotnet build
+dotnet run --project CH02_FSharpSamples08_01
+```
+
+每個範例印完結果後會等你按 Enter，再印一行空白行才結束。下面的輸出省略了最後那行空白行。
+
+*English: Install the .NET 10 SDK, then run the two commands above. Each example waits for Enter at the end and prints one blank line, which the blocks below leave out.*
+
 ## 範例
 
 | 專案 | 主題 | Topic |
@@ -18,19 +35,6 @@ Visual F# 2017 的第 2 章範例練習，八個主控台小專案。範例出�
 | [`CH02_FSharpSamples06_02`](CH02_FSharpSamples06_02/Program.fs) | [字串變數宣告與脫逸字元](#ch02_fsharpsamples06_02) | Strings and escape characters |
 | [`CH02_FSharpSamples07_01`](CH02_FSharpSamples07_01/Program.fs) | [結合 .NET 物件（`String`、`DateTime`）](#ch02_fsharpsamples07_01) | .NET string and date APIs |
 | [`CH02_FSharpSamples08_01`](CH02_FSharpSamples08_01/Program.fs) | [遞迴函數，計算費伯納西數列](#ch02_fsharpsamples08_01) | Recursion (Fibonacci) |
-
-## 怎麼執行
-
-需要 [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)。在方案資料夾執行：
-
-```
-dotnet build
-dotnet run --project CH02_FSharpSamples08_01
-```
-
-每個範例印完結果後會等你按 Enter，再印一行空白行才結束。下面的輸出省略了最後那行空白行。
-
-*English: Install the .NET 10 SDK, then run the two commands above. Each example waits for Enter at the end and prints one blank line, which the blocks below leave out.*
 
 ## 執行結果
 
