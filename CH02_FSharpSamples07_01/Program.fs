@@ -5,6 +5,8 @@
 // **************************************************
 open System
 
+Console.OutputEncoding <- Text.Encoding.UTF8
+
 let mutable thisIsAStringConstant = "這是一個字串變數"
 let mutable 這是字串變數 : string = "This is A string"
 let mutable 這是一個字串變數_01 = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"

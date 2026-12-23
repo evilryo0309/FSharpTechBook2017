@@ -6,6 +6,8 @@ let mutable 這是字串變數 = "This is A string"
 let mutable 這是一個字串變數_01 = "ABCDEFGHIJ"
 let mutable _XDataString : string = "Visual F# 2017 String Type"
 
+System.Console.OutputEncoding <- System.Text.Encoding.UTF8
+
 // **************************************************
 // Visual F# 2017 字串脫逸字元應用程式
 // **************************************************
