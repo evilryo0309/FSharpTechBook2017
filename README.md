@@ -6,6 +6,8 @@ Visual F# 2017 的第 2 章範例練習，八個主控台小專案。範例出�
 
 *English: Eight small F# console projects, examples from a 2017 F# book (chapter 2). They cover functions, operators, tuples, reference cells, strings, .NET string and date APIs, and recursion. Each one's real output is below.*
 
+**[作品頁 Work page](https://evilryo0309.github.io/work/fsharptechbook2017/)**
+
 ## 範例
 
 | 專案 | 主題 | Topic |
